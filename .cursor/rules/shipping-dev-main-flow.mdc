@@ -1,0 +1,16 @@
+---
+description: Ship changes through the dev to main pull-request flow
+alwaysApply: true
+---
+
+# Shipping through dev → main
+
+This repository uses the dev → main flow. Follow it on every change, even when the skill is not attached.
+
+- Never push or force-push `dev` or `main`. People and agents only push topic branches.
+- Never open, approve, merge, or close the flow's pull requests (`gh pr create`, `gh pr merge`, `--admin`, squash, rebase). Workflows open them and merge with a merge commit after the **CI passed** check is green. Marking your own PR as a draft to stop a merge is allowed.
+- Branch names are `feat/<issue>-<slug>`, `fix/<issue>-<slug>`, `docs/<issue>-<slug>`, `ci/<issue>-<slug>`, or `build/<issue>-<slug>` into `dev`. Hotfixes are `hotfix/<issue>-<slug>` into `main`. Any other prefix gets no PR and fails CI.
+- Use Conventional Commits. Do not hand-edit version numbers, `CHANGELOG.md`, `.release-please-manifest.json`, or `v*` tags. release-please owns versions.
+- Do not weaken a check: no skipped tests, disabled lint rules, `--no-verify`, or `continue-on-error`, unless the user asks.
+- Never print, copy, or store tokens. Tools read `GH_TOKEN` from the environment.
+- The one-time bootstrap that created `dev` and the workflow files is already done. Do not repeat a direct push to `main` or `dev`.
