@@ -12,7 +12,7 @@ export default function SolutionsPage() {
         eyebrow="Solutions"
         title="One engine. Three disconnected environments."
         lede="Defense, industrial, and maritime teams share the same problem: the work happens where the network does not."
-        video="/video/ship.webm"
+        video="/video/vessel.webm"
       />
       <div className="mx-auto max-w-6xl space-y-20 px-5 py-16">
         <section id="defense" className="grid items-center gap-8 md:grid-cols-2">

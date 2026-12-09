@@ -12,7 +12,7 @@ export default function HomePage() {
           poster="/images/hero-1600.webp"
           clips={[
             { src: "/video/earth.webm", className: "beat-earth" },
-            { src: "/video/ship.webm", className: "beat-ship" },
+            { src: "/video/vessel.webm", className: "beat-ship" },
           ]}
         />
         <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pb-16 pt-28 text-[#eceae4]">
