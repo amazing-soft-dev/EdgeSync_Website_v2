@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/amazing-soft-dev/EdgeSync_Website_v2/compare/v0.2.0...v0.2.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **site:** drop sensor-HUD footage from the hero ([6936edd](https://github.com/amazing-soft-dev/EdgeSync_Website_v2/commit/6936edd8b824fbd3879e703adbac86bff493a9ae))
+* **site:** drop sensor-HUD footage from the hero ([50c951e](https://github.com/amazing-soft-dev/EdgeSync_Website_v2/commit/50c951ee6b1e3a1ef5c48a807c739af5eba7b60e)), closes [#2](https://github.com/amazing-soft-dev/EdgeSync_Website_v2/issues/2)
+
 ## [0.2.0](https://github.com/amazing-soft-dev/EdgeSync_Website_v2/compare/v0.1.0...v0.2.0) (2026-12-09)
 
 
