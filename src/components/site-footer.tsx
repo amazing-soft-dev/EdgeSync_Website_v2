@@ -61,8 +61,11 @@ export function SiteFooter() {
         <p>EdgeSync: offline-first sync for applications that cannot count on the network.</p>
         <p>{disclaimer}</p>
         <p>
-          Imagery: Wikimedia Commons (Earth View from Space; Indian Ocean vessel), Unsplash portraits and stills. Placeholder
-          portraits are not photographs of the people named on the about page.
+          Imagery: Wikimedia Commons ({" "}
+          <a href="https://commons.wikimedia.org/wiki/File:Animation_of_Rotating_Earth_at_Night.webm">rotating Earth at night</a>
+          {"; "}
+          <a href="https://commons.wikimedia.org/wiki/File:Container_ship.webm">container ship</a> by Jan Ainali, CC BY-SA 4.0).
+          Unsplash portraits and stills. Placeholder portraits are not photographs of the people named on the about page.
         </p>
       </div>
     </footer>

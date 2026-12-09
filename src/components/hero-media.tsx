@@ -10,24 +10,25 @@ type Props = {
 };
 
 export function HeroMedia({ poster, clips, stars = false }: Props) {
-  const [reduced, setReduced] = useState(false);
+  const [motion, setMotion] = useState<"unknown" | "full" | "reduced">("unknown");
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const apply = () => setReduced(media.matches);
+    const apply = () => setMotion(media.matches ? "reduced" : "full");
     apply();
     media.addEventListener("change", apply);
     return () => media.removeEventListener("change", apply);
   }, []);
 
+  const play = motion === "full";
+
   return (
     <div className="absolute inset-0">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={poster} alt="" className="absolute inset-0 h-full w-full object-cover" />
-      {stars && !reduced ? <AstraField /> : null}
-      {reduced
-        ? null
-        : clips.map((clip) => (
+      {stars && play ? <AstraField /> : null}
+      {play
+        ? clips.map((clip) => (
             <video
               key={clip.src}
               className={`absolute inset-0 h-full w-full object-cover ${clip.className}`}
@@ -39,7 +40,8 @@ export function HeroMedia({ poster, clips, stars = false }: Props) {
             >
               <source src={clip.src} type="video/webm" />
             </video>
-          ))}
+          ))
+        : null}
       <div className="hero-scrim absolute inset-0" />
     </div>
   );

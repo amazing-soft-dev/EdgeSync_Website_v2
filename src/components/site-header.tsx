@@ -35,14 +35,19 @@ export function SiteHeader() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-40 border-b transition ${
-        solid || open ? "border-[var(--line)] bg-[var(--bg)]/90 backdrop-blur" : "border-transparent"
+        solid || open
+          ? "border-[var(--line)] bg-[var(--bg)]/90 text-[var(--fg)] backdrop-blur"
+          : "border-transparent text-[#eceae4]"
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
         <Link href="/" className="text-sm font-semibold tracking-[0.18em] uppercase">
           EdgeSync
         </Link>
-        <nav className="hidden items-center gap-6 text-sm text-[var(--muted)] lg:flex" aria-label="Primary">
+        <nav
+          className={`hidden items-center gap-6 text-sm lg:flex ${solid ? "text-[var(--muted)]" : "text-[#eceae4]/75"}`}
+          aria-label="Primary"
+        >
           {nav.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-[var(--fg)]">
               {item.label}
@@ -50,7 +55,12 @@ export function SiteHeader() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <button type="button" onClick={toggleTheme} className="text-xs tracking-wide text-[var(--muted)]" aria-pressed={light}>
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className={`text-xs tracking-wide ${solid || open ? "text-[var(--muted)]" : "text-[#eceae4]/80"}`}
+            aria-pressed={light}
+          >
             {light ? "Dark" : "Light"}
           </button>
           <Link
