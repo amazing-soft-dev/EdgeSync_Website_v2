@@ -147,3 +147,4 @@ vite.config.ts.timestamp-*
 
 # docs
 /edgesync_document_pack_docs
+/assets/raw
