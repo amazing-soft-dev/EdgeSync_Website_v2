@@ -28,7 +28,7 @@ Paid libraries were not downloaded. Pexels pages returned a Cloudflare challenge
 
 | Use | Shortlist | Shipped |
 | --- | --- | --- |
-| Homepage hero | Pexels 36030226 (Earth, 10s, Nicola Narracci), 25906426 (ocean), 35239446 (naval vessel, Beata L.). Artgrid and Pond5 were not reachable without an account. | Wikimedia `Earth_View_from_Space.webm` (11s) then `Indian_Ocean_Iranian_vessel_(998184).webm` (20s, vessel on the ocean). Crossfade over 10 seconds. |
+| Homepage hero | Pexels 36030226 (Earth, 10s, Nicola Narracci), 25906426 (ocean), 35239446 (naval vessel, Beata L.). Artgrid and Pond5 were not reachable without an account. | Wikimedia `Animation_of_Rotating_Earth_at_Night.webm` (30s, 1080p) then the 480p transcode of `Container_ship.webm` (Jan Ainali, CC BY-SA 4.0). Crossfade over 10 seconds. Two earlier clips that carried an UNCLASSIFIED sensor HUD were replaced. |
 | Defense / sea still | Getty and Shutterstock not downloaded. DVIDS not fetched. | Unsplash sea still, credit in the footer. |
 | Industrial still | Adobe Stock not downloaded. | Unsplash plant still. |
 | Portraits | Unsplash professional photos, saved as placeholder files. | `public/images/p-*.webp`. Alt text says placeholder. |
